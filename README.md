@@ -107,3 +107,48 @@ Ideal combinar con filtros de liquidez para evitar gaps espurios.
 
 ## 👤Autora
 Flavia Hepp Proyecto de SQL aplicó un análisis de riesgo basado en eventos.
+
+***
+📊 **¿Las noticias generan movimiento… o tendencia?**
+
+Cuando una empresa publica resultados, muchas veces vemos un **gap de apertura**.
+Pero la verdadera pregunta no es qué pasa ese día… sino **qué pasa después**.
+
+👉 Analicé la **persistencia de la señal tras eventos de Ganancias**, comparando el gap inicial con el rendimiento acumulado a 5 días.
+
+💡 **Insight clave:**
+En casos como NVIDIA, un gap positivo tras resultados no solo puede sostenerse…
+sino incluso **amplificarse en los días siguientes**.
+
+---
+
+📈 **¿Qué medí?**
+
+* Gap inicial: *(Open evento vs. Close previo)*
+* Rendimiento total a 5 días
+* Comparación entre ambos para detectar:
+
+  * ✅ **Persistencia** → el movimiento continúa
+  * ⚠️ **Reversión parcial** → el mercado corrige el impulso inicial
+
+---
+
+🧠 **¿Cómo interpretarlo?**
+
+* Persistencia → señal fuerte, posible *post-earnings drift*
+* Reversión → sobre-reacción inicial del mercado
+* Diferencia entre ambos → clave para estrategias *event-driven*
+
+---
+
+⚡ **¿Por qué importa?**
+
+Porque muchas oportunidades no están en el primer movimiento…
+sino en lo que el mercado hace después de digerir la información.
+
+---
+
+📌 Pregunta para la comunidad:
+¿Operan el gap inicial… o prefieren posicionarse para capturar la continuación?
+
+#QuantFinance #Trading #DataScience #StockMarket #Earnings #Alpha #SQL #Analytics
